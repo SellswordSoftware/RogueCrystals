@@ -90,7 +90,7 @@ static DropKind pickupNotice;
 static uint8_t pickupFrames;
 static Enemy roomEnemies[RoomEnemyCount];
 static uint32_t clearedEncounters;
-static uint8_t hearts, invulnerable;
+static uint8_t hearts, invulnerable, roomGrace;
 static uint32_t combatFrame;
 static Starter selected = Starter::Ice;
 static Screen pickerReturn = Screen::Title;
@@ -111,6 +111,7 @@ static bool doorsLocked() {
 }
 
 static void enterEncounter() {
+    roomGrace = SpellFrameRate;
     cacheWaveDelay = 0;
     cacheWave = dungeon.rooms[mage.room].layout == Cache ? 1 : 0;
     if (clearedEncounters & (uint32_t(1) << mage.room)) {
@@ -1392,14 +1393,6 @@ static void drawMap() {
     }
 }
 
-static void drawSeed() {
-    static const char Hex[] = "0123456789ABCDEF";
-    char label[] = "00000000";
-    for (uint8_t digit = 0; digit < 8; ++digit)
-        label[digit] = Hex[(dungeon.seed >> (28 - 4 * digit)) & 15];
-    text35(60, 11, label, Slate);
-}
-
 static void drawSpellSlot(int x, const char *button, const SpellCast &slot, bool equipped) {
     text35(x, 11, button, Slate);
     if (!equipped) {
@@ -1854,7 +1847,6 @@ static void drawCave() {
     for (uint8_t i = 0; i < room.layout; ++i)
         while (*roomName++) {}
     text35(4, 3, roomName, White);
-    drawSeed();
     drawSpellSlot(3, "A", cast, true);
     drawSpellSlot(31, "B", secondary, secondaryEquipped);
     for (uint8_t i = 0; i < uint8_t(Passive::Count); ++i)
@@ -1869,8 +1861,12 @@ static void drawCave() {
     }
     for (uint8_t i = 0; i < 3; ++i) {
         const Colour heart = i < hearts ? Ember : Stone;
-        gfx_fillRect(80 + i * 4, 3, 3, 2, heart);
-        gfx_fillRect(81 + i * 4, 5, 1, 1, heart);
+        const int x = 58 + i * 7;
+        gfx_fillRect(x, 10, 2, 1, heart);
+        gfx_fillRect(x + 3, 10, 2, 1, heart);
+        gfx_fillRect(x, 11, 5, 2, heart);
+        gfx_fillRect(x + 1, 13, 3, 1, heart);
+        gfx_fillRect(x + 2, 14, 1, 1, heart);
     }
     for (uint8_t i = 0; i < cast.tempo; ++i)
         gfx_fillRect(80 + i * 4, 16, 2, 2, Turquoise);
@@ -2051,11 +2047,17 @@ void loop() {
                     --invulnerable;
                 ++combatFrame;
                 bool hitMage = false;
-                for (Enemy &enemy : roomEnemies) {
-                    hitMage |= enemy.tick(shape, mage, combatFrame);
-                    hitMage |= enemy.touchesMage(mage);
+                const bool enemiesReady = !roomGrace;
+                if (enemiesReady) {
+                    for (Enemy &enemy : roomEnemies) {
+                        hitMage |= enemy.tick(shape, mage, combatFrame);
+                        hitMage |= enemy.touchesMage(mage);
+                    }
+                } else {
+                    --roomGrace;
                 }
-                if (dungeon.floor == Floor::Keep && dungeon.rooms[mage.room].layout == Guardian)
+                if (dungeon.floor == Floor::Keep && dungeon.rooms[mage.room].layout == Guardian
+                    && (enemiesReady || !roomEnemies[0].hp))
                     hitMage |= updateWarden(roomEnemies, shape, mage);
                 if (hitMage && !invulnerable) {
                     queueSfx(Sfx::Hurt);
@@ -2065,7 +2067,8 @@ void loop() {
                 }
                 if (wasActive) {
                     splitDefeatedSlime(roomEnemies, shape);
-                    updateBroodSummons(roomEnemies, shape, mage);
+                    if (enemiesReady)
+                        updateBroodSummons(roomEnemies, shape, mage);
                 }
                 if (wasActive && !encounterActive()) {
                     if (cacheWave == 1) {

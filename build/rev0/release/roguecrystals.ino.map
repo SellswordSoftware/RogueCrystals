@@ -281,7 +281,7 @@ Archive member included to satisfy reference by file (symbol)
 /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libnosys.a(read.o)
                               /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-readr.o) (_read)
 /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imacxw/ilp32/libgcc.a(save-restore.o)
-                              /tmp/ccmO4qhA.ltrans0.ltrans.o (__riscv_save_12)
+                              /tmp/ccpfOiAy.ltrans0.ltrans.o (__riscv_save_12)
 
 Allocating common symbols
 Common symbol       size              file
@@ -290,43 +290,43 @@ errno               0x4               /home/mike/.arduino15/packages/CHGame/tool
 
 Discarded input sections
 
- .text          0x0000000000000000        0x0 /tmp/ccmO4qhA.ltrans0.ltrans.o
- .data          0x0000000000000000        0x0 /tmp/ccmO4qhA.ltrans0.ltrans.o
- .bss           0x0000000000000000        0x0 /tmp/ccmO4qhA.ltrans0.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5Print11printNumberEmh
-                0x0000000000000000       0x70 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000       0x70 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK9IPAddress7printToER5Print
-                0x0000000000000000       0x56 /tmp/ccmO4qhA.ltrans0.ltrans.o
- .text._sbrk    0x0000000000000000       0x2e /tmp/ccmO4qhA.ltrans0.ltrans.o
- .text._write   0x0000000000000000       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000       0x56 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .text._sbrk    0x0000000000000000       0x2e /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .text._write   0x0000000000000000       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.startup._GLOBAL__sub_I__ZN9IPAddressC2Ev
-                0x0000000000000000        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .data.AHBPrescTable
-                0x0000000000000000       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .data.APBAHBPrescTable
-                0x0000000000000000       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.CDC_writePointer
-                0x0000000000000000        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.CTLR2_tmp
-                0x0000000000000000        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.NVIC_Priority_Group
-                0x0000000000000000        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL4melIE
-                0x0000000000000000        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL4melTE
-                0x0000000000000000        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL5notesE
-                0x0000000000000000        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL9scoreWaitE
-                0x0000000000000000        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZZ18gfx_directFillRecthhhhtE6colour
-                0x0000000000000000        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata.CFGHR_tmpA
-                0x0000000000000000        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata._ZN5audioL10scoreLoopsE
-                0x0000000000000000        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata.curbrk.4282
-                0x0000000000000000        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000000000        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text          0x0000000000000000        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
  .data          0x0000000000000000        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
  .bss           0x0000000000000000        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
@@ -871,7 +871,7 @@ Linker script and memory map
                 0x000000000000c700                __FLASH_SIZE = 0xc700
                 0x00000000000047f0                __RAM_SIZE = 0x47f0
 START GROUP
-LOAD /tmp/ccmO4qhA.ltrans0.ltrans.o
+LOAD /tmp/ccpfOiAy.ltrans0.ltrans.o
 LOAD /home/mike/code/chgame/roguecrystals/build/rev0/release/libraries/CHGame/CHGame.a
 LOAD /home/mike/code/chgame/roguecrystals/build/rev0/release/libraries/CHGfx/CHGfx.a
 LOAD /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libprintf.a
@@ -911,7 +911,7 @@ END GROUP
                 0x0000000000003100                . = ALIGN (0x40)
  *fill*         0x00000000000030e0       0x20 
 
-.text           0x0000000000003100     0xbf84
+.text           0x0000000000003100     0xbf6c
                 0x0000000000003100                . = ALIGN (0x4)
  *(.text)
  .text          0x0000000000003100       0xa8 /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memset.o)
@@ -945,589 +945,587 @@ END GROUP
                 0x00000000000031fc                __riscv_restore_1
  *(.text.*)
  .text._ZN5rogueL6vacantERKNS_7DungeonEaa.constprop.105
-                0x0000000000003208       0x6c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003208       0x6c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL10branchCellERKNS_7DungeonEaa.constprop.104
-                0x0000000000003274       0x26 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003274       0x26 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK5rogue7Dungeon9floorSeedEv.constprop.100
-                0x000000000000329a       0x2e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000329a       0x2e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue5Enemy5spawnENS_9EnemyKindEiiRKNS_8ExplorerEb.constprop.90
-                0x00000000000032c8       0x9a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000032c8       0x9a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK5rogue7Scenery8intactAtEii.constprop.44
-                0x0000000000003362       0x58 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003362       0x58 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK6CHGame11justPressedEh.constprop.24
-                0x00000000000033ba       0x1a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000033ba       0x1a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK12RewardBlurbs6decodeERtPc.constprop.18
-                0x00000000000033d4       0x72 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000033d4       0x72 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.delay.part.0
-                0x0000000000003446       0x1a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003446       0x1a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.USB_EP0_copyDescr
-                0x0000000000003460       0x30 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003460       0x30 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.USB_EP_init
-                0x0000000000003490       0x68 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003490       0x68 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.string_to_utf16le_descriptor
-                0x00000000000034f8       0x1e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000034f8       0x1e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.uint32_to_hex_string
-                0x0000000000003516       0x3e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003516       0x3e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.EXTI_GetITStatus
-                0x0000000000003554       0x1e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003554       0x1e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z19_gpio_exti_callbackt
-                0x0000000000003572       0x2a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003572       0x2a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.getCurrentMicros
-                0x000000000000359c       0x62 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000359c       0x62 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z12gfx_fillRectiiiih
-                0x00000000000035fe       0x62 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000035fe       0x62 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z9gfx_clearh.constprop.21
-                0x0000000000003660        0xe /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003660        0xe /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z9gfx_data8h
-                0x000000000000366e       0x44 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000366e       0x44 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z7gfx_cmdh
-                0x00000000000036b2       0x80 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000036b2       0x80 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL12rstDriveHighv
-                0x0000000000003732       0x26 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003732       0x26 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN3pal6commitEv
-                0x0000000000003758       0xa4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003758       0xa4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN3pal4initEPKt
-                0x00000000000037fc       0x2a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000037fc       0x2a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z18chgame_readButtonsv
-                0x0000000000003826       0x64 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003826       0x64 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z11text35WidthPKc
-                0x000000000000388a       0x3c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000388a       0x3c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._Z8text35x2iiPKch
-                0x00000000000038c6       0x96 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000038c6       0x96 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5audio3sfxEh
-                0x000000000000395c       0x72 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000395c       0x72 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5audioL4toneEtb
-                0x00000000000039ce       0x98 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000039ce       0x98 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK5rogue5Enemy4bossEv.isra.1.lto_priv.109
-                0x0000000000003a66       0x12 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003a66       0x12 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL11boltEnemyAtEPKNS_5EnemyEhiit.constprop.33
-                0x0000000000003a78       0x80 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003a78       0x80 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL16drawReactionJumpRKN5rogue12ReactionJumpEii.part.2
-                0x0000000000003af8       0xb6 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003af8       0xb6 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL15nearRewardChestv
-                0x0000000000003bae       0x22 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003bae       0x22 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL18chestRewardPendingv
-                0x0000000000003bd0       0x38 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003bd0       0x38 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL13drawSpellSlotiPKcRKN5rogue9SpellCastEb
-                0x0000000000003c08      0x116 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003c08      0x116 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL9drawPaintiiPK9PaintRecth
-                0x0000000000003d1e       0x32 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003d1e       0x32 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL14drawWindupDotsiiiiiihh6Colour
-                0x0000000000003d50       0x54 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003d50       0x54 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL8centerediPKc6Colour
-                0x0000000000003da4       0x34 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003da4       0x34 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL15encounterActivev
-                0x0000000000003dd8       0x1c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003dd8       0x1c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL11doorsLockedv
-                0x0000000000003df4       0x14 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003df4       0x14 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN12SpriteReader4readEh
-                0x0000000000003e08       0x30 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003e08       0x30 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL11drawArtworkPKhhhhhh.constprop.23
-                0x0000000000003e38       0xbc /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003e38       0xbc /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN12SpriteReader4nextEv
-                0x0000000000003ef4       0x50 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003ef4       0x50 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL14drawSpriteRunsPKhPK6Colouriihhbb
-                0x0000000000003f44       0x6a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003f44       0x6a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL8drawMageiib
-                0x0000000000003fae       0x3c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003fae       0x3c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue9SpellCast9clearRoomEv
-                0x0000000000003fea       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000003fea       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue14spellPointOpenERKNS_12RoomTemplateEii
-                0x000000000000400a       0x60 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000400a       0x60 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL14drawBriarPatchRKN5rogue10BriarPatchERKNS_12RoomTemplateEii.part.3
-                0x000000000000406a       0x6c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000406a       0x6c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL9fanCanHitERKNS_10CastEffectENS_7StarterERKNS_9SpellSpecERKNS_12RoomTemplateEii
-                0x00000000000040d6       0xc2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000040d6       0xc2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue13spellPathOpenERKNS_12RoomTemplateEiiii
-                0x0000000000004198       0x5a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004198       0x5a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue14tickBriarPatchERNS_10BriarPatchEPNS_5EnemyEhRKNS_12RoomTemplateE.part.1.constprop.60
-                0x00000000000041f2       0x84 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000041f2       0x84 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL12nearestOtherERNS_5EnemyEPS0_hRKNS_12RoomTemplateEiiaahbt.constprop.57
-                0x0000000000004276       0xb4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004276       0xb4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL10laneTargetERKNS_5EnemyEPS0_hRKNS_12RoomTemplateEaaaPS1_t.constprop.56
-                0x000000000000432a       0xa2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000432a       0xa2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue18spellFootprintOpenERKNS_12RoomTemplateEiii
-                0x00000000000043cc       0x4c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000043cc       0x4c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL10validSpawnEPKNS_5EnemyEhRKNS_12RoomTemplateERKNS_8ExplorerEiiii.constprop.94
-                0x0000000000004418       0x8a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004418       0x8a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue6isBoltENS_7StarterE
-                0x00000000000044a2        0xe /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000044a2        0xe /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL10drawSpellsRKN5rogue9SpellCastERKNS_12RoomTemplateEii
-                0x00000000000044b0      0x60e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000044b0      0x60e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue8queueSfxENS_3SfxE
-                0x0000000000004abe       0x22 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004abe       0x22 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue6Random4nextEv.isra.0.lto_priv.111
-                0x0000000000004ae0       0x3a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004ae0       0x3a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue7Scenery5enterERKNS_7DungeonEh.constprop.47
-                0x0000000000004b1a      0x152 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004b1a      0x152 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue17populateEncounterERA11_NS_5EnemyERKNS_7DungeonERKNS_8ExplorerEb.constprop.86
-                0x0000000000004c6c      0x288 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004c6c      0x288 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL14enterEncounterv
-                0x0000000000004ef4       0x5a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004ef4       0x62 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue9fireSetupERKNS_5EnemyE
-                0x0000000000004f4e       0x26 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004f56       0x26 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue5Enemy10takeDamageEh
-                0x0000000000004f74       0x1e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004f7c       0x1e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue5Enemy9tickStoneERKNS_12RoomTemplateERKNS_8ExplorerEPS0_.part.9.constprop.82
-                0x0000000000004f92      0x122 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000004f9a      0x122 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL11damageBurstEPNS_5EnemyEhiiiPKNS_12RoomTemplateE.constprop.55
-                0x00000000000050b4       0x52 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000050bc       0x52 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue9Reactions7fireHitERNS_5EnemyEPS1_hRKNS_12RoomTemplateERbh.constprop.49
-                0x0000000000005106      0x104 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000510e      0x104 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL14finishEmberHitERNS_10CastEffectERNS_5EnemyEPS2_hRKNS_12RoomTemplateERNS_9ReactionsEhh.constprop.34
-                0x000000000000520a       0x5a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000005212       0x5a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue5Enemy3hitENS_7StarterEh.part.12
-                0x0000000000005264      0x108 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000526c      0x108 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue5Enemy9blockFromEii
-                0x000000000000536c       0x5e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000005374       0x5e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL13advanceThornsERNS_10CastEffectERKNS_12RoomTemplateEPNS_5EnemyEhPKNS_7SceneryE.constprop.29
-                0x00000000000053ca      0x11c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000053d2      0x11c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue5Enemy8pushStepERKNS_12RoomTemplateEaa
-                0x00000000000054e6       0x36 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000054ee       0x36 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL11advanceBoltERNS_10CastEffectENS_7StarterEhRKNS_12RoomTemplateEPNS_5EnemyEhPNS_7SceneryERNS_9ReactionsE.constprop.31
-                0x000000000000551c      0x74e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000005524      0x74e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL10hitWithFanERNS_10CastEffectENS_7StarterERKNS_9SpellSpecERKNS_12RoomTemplateEPNS_5EnemyEhPNS_7SceneryERNS_9ReactionsE.constprop.30
-                0x0000000000005c6a      0x62a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000005c72      0x62a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue9SpellCast4tickERKNS_8ExplorerERKNS_12RoomTemplateEbPNS_5EnemyEhPNS_7SceneryEPNS_8PassivesE.constprop.28
-                0x0000000000006294      0x512 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000629c      0x512 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL9stepEnemyERNS_5EnemyERKNS_12RoomTemplateEaa
-                0x00000000000067a6       0x3e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000067ae       0x3e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogue5Enemy9tickSlingERKNS_12RoomTemplateERKNS_8ExplorerEiim.constprop.80
-                0x00000000000067e4      0x244 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000067ec      0x244 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK5rogue4Room10doorCenterEh
-                0x0000000000006a28       0x4a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000006a30       0x4a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK5rogue4Room9doorCellYEh
-                0x0000000000006a72       0x32 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000006a7a       0x32 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZNK5rogue4Room9doorCellXEh
-                0x0000000000006aa4       0x36 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000006aac       0x36 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZN5rogueL7addRoomERNS_7DungeonEhhNS_6LayoutEh.constprop.103
-                0x0000000000006ada       0xd4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000006ae2       0xd4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL8drawCavev
-                0x0000000000006bae     0x19e6 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000006bb6     0x19ca /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL10enterFloorN5rogue5FloorEm
-                0x0000000000008594      0x476 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000000008580      0x476 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text._ZL9startCavemN5rogue7StarterE
-                0x0000000000008a0a       0x7e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000000089f6       0x7e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .text.loop.part.9
-                0x0000000000008a88     0x24da /tmp/ccmO4qhA.ltrans0.ltrans.o
- .text._init    0x000000000000af62        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000af62                _init
+                0x0000000000008a74     0x24f6 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .text._init    0x000000000000af6a        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000af6a                _init
  .text.startup.main
-                0x000000000000af64      0x73a /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000af64                main
+                0x000000000000af6c      0x73a /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000af6c                main
  .text.USBFS_IRQHandler
-                0x000000000000b69e      0x42c /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000b69e                USBFS_IRQHandler
+                0x000000000000b6a6      0x42c /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000b6a6                USBFS_IRQHandler
  .text.SystemInit
-                0x000000000000baca       0x42 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000baca                SystemInit
+                0x000000000000bad2       0x42 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bad2                SystemInit
  .text.while1_handler
-                0x000000000000bb0c        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bb0c                TIM1_CC_IRQHandler
-                0x000000000000bb0c                TIM2_UP_IRQHandler
-                0x000000000000bb0c                USBPD_IRQHandler
-                0x000000000000bb0c                PVD_IRQHandler
-                0x000000000000bb0c                Break_Point_Handler
-                0x000000000000bb0c                TIM2_TRG_COM_IRQHandler
-                0x000000000000bb0c                TIM2_CC_IRQHandler
-                0x000000000000bb0c                SPI1_IRQHandler
-                0x000000000000bb0c                AWU_IRQHandler
-                0x000000000000bb0c                Ecall_M_Mode_Handler
-                0x000000000000bb0c                DMA1_Channel4_IRQHandler
-                0x000000000000bb0c                ADC1_IRQHandler
-                0x000000000000bb0c                TIM2_BRK_IRQHandler
-                0x000000000000bb0c                USART3_IRQHandler
-                0x000000000000bb0c                DMA1_Channel7_IRQHandler
-                0x000000000000bb0c                USBPDWakeUp_IRQHandler
-                0x000000000000bb0c                I2C1_EV_IRQHandler
-                0x000000000000bb0c                USART4_IRQHandler
-                0x000000000000bb0c                DMA1_Channel6_IRQHandler
-                0x000000000000bb0c                TIM3_IRQHandler
-                0x000000000000bb0c                TIM1_TRG_COM_IRQHandler
-                0x000000000000bb0c                DMA1_Channel1_IRQHandler
-                0x000000000000bb0c                DMA1_Channel8_IRQHandler
-                0x000000000000bb0c                PIOC_IRQHandler
-                0x000000000000bb0c                DMA1_Channel5_IRQHandler
-                0x000000000000bb0c                TIM1_UP_IRQHandler
-                0x000000000000bb0c                WWDG_IRQHandler
-                0x000000000000bb0c                Ecall_U_Mode_Handler
-                0x000000000000bb0c                SW_Handler
-                0x000000000000bb0c                TIM1_BRK_IRQHandler
-                0x000000000000bb0c                OPA_IRQHandler
-                0x000000000000bb0c                USART2_IRQHandler
-                0x000000000000bb0c                DMA1_Channel2_IRQHandler
-                0x000000000000bb0c                FLASH_IRQHandler
-                0x000000000000bb0c                USBFSWakeUp_IRQHandler
-                0x000000000000bb0c                USART1_IRQHandler
-                0x000000000000bb0c                I2C1_ER_IRQHandler
+                0x000000000000bb14        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bb14                TIM1_CC_IRQHandler
+                0x000000000000bb14                TIM2_UP_IRQHandler
+                0x000000000000bb14                USBPD_IRQHandler
+                0x000000000000bb14                PVD_IRQHandler
+                0x000000000000bb14                Break_Point_Handler
+                0x000000000000bb14                TIM2_TRG_COM_IRQHandler
+                0x000000000000bb14                TIM2_CC_IRQHandler
+                0x000000000000bb14                SPI1_IRQHandler
+                0x000000000000bb14                AWU_IRQHandler
+                0x000000000000bb14                Ecall_M_Mode_Handler
+                0x000000000000bb14                DMA1_Channel4_IRQHandler
+                0x000000000000bb14                ADC1_IRQHandler
+                0x000000000000bb14                TIM2_BRK_IRQHandler
+                0x000000000000bb14                USART3_IRQHandler
+                0x000000000000bb14                DMA1_Channel7_IRQHandler
+                0x000000000000bb14                USBPDWakeUp_IRQHandler
+                0x000000000000bb14                I2C1_EV_IRQHandler
+                0x000000000000bb14                USART4_IRQHandler
+                0x000000000000bb14                DMA1_Channel6_IRQHandler
+                0x000000000000bb14                TIM3_IRQHandler
+                0x000000000000bb14                TIM1_TRG_COM_IRQHandler
+                0x000000000000bb14                DMA1_Channel1_IRQHandler
+                0x000000000000bb14                DMA1_Channel8_IRQHandler
+                0x000000000000bb14                PIOC_IRQHandler
+                0x000000000000bb14                DMA1_Channel5_IRQHandler
+                0x000000000000bb14                TIM1_UP_IRQHandler
+                0x000000000000bb14                WWDG_IRQHandler
+                0x000000000000bb14                Ecall_U_Mode_Handler
+                0x000000000000bb14                SW_Handler
+                0x000000000000bb14                TIM1_BRK_IRQHandler
+                0x000000000000bb14                OPA_IRQHandler
+                0x000000000000bb14                USART2_IRQHandler
+                0x000000000000bb14                DMA1_Channel2_IRQHandler
+                0x000000000000bb14                FLASH_IRQHandler
+                0x000000000000bb14                USBFSWakeUp_IRQHandler
+                0x000000000000bb14                USART1_IRQHandler
+                0x000000000000bb14                I2C1_ER_IRQHandler
  .text.HardFault_Handler
-                0x000000000000bb10        0x8 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bb10                HardFault_Handler
+                0x000000000000bb18        0x8 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bb18                HardFault_Handler
  .text.NMI_Handler
-                0x000000000000bb18        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bb18                NMI_Handler
+                0x000000000000bb20        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bb20                NMI_Handler
  .text.EXTI25_16_IRQHandler
-                0x000000000000bb1c       0x34 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bb1c                EXTI25_16_IRQHandler
+                0x000000000000bb24       0x34 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bb24                EXTI25_16_IRQHandler
  .text.EXTI15_8_IRQHandler
-                0x000000000000bb50       0x3a /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bb50                EXTI15_8_IRQHandler
+                0x000000000000bb58       0x3a /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bb58                EXTI15_8_IRQHandler
  .text.EXTI7_0_IRQHandler
-                0x000000000000bb8a       0x38 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bb8a                EXTI7_0_IRQHandler
+                0x000000000000bb92       0x38 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bb92                EXTI7_0_IRQHandler
  .text.SysTick_Handler
-                0x000000000000bbc2       0xec /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bbc2                SysTick_Handler
+                0x000000000000bbca       0xec /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bbca                SysTick_Handler
  .text.chgame_fault
-                0x000000000000bcae       0x3a /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bcae                chgame_fault
+                0x000000000000bcb6       0x3a /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bcb6                chgame_fault
  .text.DMA1_Channel3_IRQHandler
-                0x000000000000bce8      0x132 /tmp/ccmO4qhA.ltrans0.ltrans.o
-                0x000000000000bce8                DMA1_Channel3_IRQHandler
+                0x000000000000bcf0      0x132 /tmp/ccpfOiAy.ltrans0.ltrans.o
+                0x000000000000bcf0                DMA1_Channel3_IRQHandler
  .text.handle_reset
-                0x000000000000be1a       0x9a /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
-                0x000000000000be1a                handle_reset
+                0x000000000000be22       0x9a /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
+                0x000000000000be22                handle_reset
  .text.__libc_init_array
-                0x000000000000beb4       0x6e /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-init.o)
-                0x000000000000beb4                __libc_init_array
- .text.memcpy   0x000000000000bf22       0xb2 /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcpy.o)
-                0x000000000000bf22                memcpy
+                0x000000000000bebc       0x6e /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-init.o)
+                0x000000000000bebc                __libc_init_array
+ .text.memcpy   0x000000000000bf2a       0xb2 /home/mike/.arduino15/packages/CHGame/tools/riscv-none-embed-gcc/8.2.0/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imacxw/ilp32/libc_nano.a(lib_a-memcpy.o)
+                0x000000000000bf2a                memcpy
  *(.rodata)
  *(.rodata*)
+ *fill*         0x000000000000bfdc        0x0 
  .rodata._ZN5rogue5Enemy3hitENS_7StarterEh.part.12
-                0x000000000000bfd4       0x1c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000bfdc       0x1c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL8drawCavev
-                0x000000000000bff0       0x48 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000bff8       0x48 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata.loop.part.9
-                0x000000000000c038       0x68 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000c040       0x68 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata.USBFS_IRQHandler
-                0x000000000000c0a0       0x3c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000c0a8       0x3c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL10SpriteRuns
-                0x000000000000c0dc       0x15 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000c0f1        0x3 
+                0x000000000000c0e4       0x15 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000c0f9        0x3 
  .rodata._ZL11KeepPalette
-                0x000000000000c0f4       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000c0fc       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL11TitlePixels
-                0x000000000000c114      0x980 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000c11c      0x980 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL12CisternNames
-                0x000000000000ca94       0x71 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000cb05        0x3 
+                0x000000000000ca9c       0x71 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000cb0d        0x3 
  .rodata._ZL12PassiveNames
-                0x000000000000cb08       0x1c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000cb10       0x1c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL12TitlePalette
-                0x000000000000cb24       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000cb2c       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL13VictoryPixels
-                0x000000000000cb44      0x9ba /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000d4fe        0x2 
+                0x000000000000cb4c      0x9ba /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000d506        0x2 
  .rodata._ZL13drawSpellSlotiPKcRKN5rogue9SpellCastEb.str1.4
-                0x000000000000d500       0x32 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000d532        0x2 
+                0x000000000000d508       0x32 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000d53a        0x2 
  .rodata._ZL13gpio_irq_conf
-                0x000000000000d534       0xd0 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000d53c       0xd0 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL14CisternPalette
-                0x000000000000d604       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000d60c       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL14RewardAlphabet
-                0x000000000000d624       0x21 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000d645        0x3 
+                0x000000000000d62c       0x21 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000d64d        0x3 
  .rodata._ZL14VictoryPalette
-                0x000000000000d648       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000d650       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL19BulwarkSpritePacked
-                0x000000000000d668      0x11b /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000d783        0x1 
+                0x000000000000d670      0x11b /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000d78b        0x1 
  .rodata._ZL22HierophantSpritePacked
-                0x000000000000d784      0x11f /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000d8a3        0x1 
+                0x000000000000d78c      0x11f /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000d8ab        0x1 
  .rodata._ZL6Blurbs
-                0x000000000000d8a4      0x1de /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000da82        0x2 
+                0x000000000000d8ac      0x1de /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000da8a        0x2 
  .rodata._ZL6FONT35
-                0x000000000000da84      0x10e /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000db92        0x2 
+                0x000000000000da8c      0x10e /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000db9a        0x2 
  .rodata._ZL7Palette
-                0x000000000000db94       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000db9c       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL8drawCavev.str1.4
-                0x000000000000dbb4       0xdd /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000dc91        0x3 
+                0x000000000000dbbc       0xd2 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000dc8e        0x2 
  .rodata._ZL9KeepNames
-                0x000000000000dc94       0x68 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000dc90       0x68 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZL9RoomNames
-                0x000000000000dcfc       0x74 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000dcf8       0x74 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZN5rogue6SpellsE
-                0x000000000000dd70       0x54 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000dd6c       0x54 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZN5rogue9TemplatesE
-                0x000000000000ddc4       0xf0 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000ddc0       0xf0 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZN5rogueL6SoundsE
-                0x000000000000deb4       0x60 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000deb0       0x60 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL10drawGoblinRKN5rogue5EnemyEiiE14clubIdlePacked
-                0x000000000000df14       0x42 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000df56        0x2 
+                0x000000000000df10       0x42 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000df52        0x2 
  .rodata._ZZL10drawGoblinRKN5rogue5EnemyEiiE15clubSwingPacked
-                0x000000000000df58       0x42 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000df9a        0x2 
+                0x000000000000df54       0x42 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000df96        0x2 
  .rodata._ZZL10drawGoblinRKN5rogue5EnemyEiiE16clubRaisedPacked
-                0x000000000000df9c       0x45 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000dfe1        0x3 
+                0x000000000000df98       0x45 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000dfdd        0x3 
  .rodata._ZZL10drawGoblinRKN5rogue5EnemyEiiE17slingSpritePacked
-                0x000000000000dfe4       0x49 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e02d        0x3 
+                0x000000000000dfe0       0x49 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e029        0x3 
  .rodata._ZZL10drawSpellsRKN5rogue9SpellCastERKNS_12RoomTemplateEiiE3orb
-                0x000000000000e030       0x14 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e02c       0x14 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL10drawSpellsRKN5rogue9SpellCastERKNS_12RoomTemplateEiiE4rays
-                0x000000000000e044       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e040       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL10drawSpellsRKN5rogue9SpellCastERKNS_12RoomTemplateEiiE4seed
-                0x000000000000e054        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e05e        0x2 
+                0x000000000000e050        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e05a        0x2 
  .rodata._ZZL10drawSpellsRKN5rogue9SpellCastERKNS_12RoomTemplateEiiE5shard
-                0x000000000000e060        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e06a        0x2 
+                0x000000000000e05c        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e066        0x2 
  .rodata._ZZL10drawSpellsRKN5rogue9SpellCastERKNS_12RoomTemplateEiiE5shell
-                0x000000000000e06c        0xf /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e07b        0x1 
+                0x000000000000e068        0xf /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e077        0x1 
  .rodata._ZZL10drawSpellsRKN5rogue9SpellCastERKNS_12RoomTemplateEiiE6needle
-                0x000000000000e07c        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e086        0x2 
+                0x000000000000e078        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e082        0x2 
  .rodata._ZZL10drawWardenRKN5rogue5EnemyERKNS_12RoomTemplateEiiE7colours
-                0x000000000000e088        0xc /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e084        0xc /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL11drawDescentvE14defeatedPixels
-                0x000000000000e094       0x47 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e0db        0x1 
+                0x000000000000e090       0x47 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e0d7        0x1 
  .rodata._ZZL11drawSceneryiiE11cratePacked
-                0x000000000000e0dc       0x18 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e0d8       0x18 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL11drawSceneryiiE11tempoPacked
-                0x000000000000e0f4       0x19 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e10d        0x3 
+                0x000000000000e0f0       0x19 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e109        0x3 
  .rodata._ZZL11drawSceneryiiE12brokenPacked
-                0x000000000000e110        0xd /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e11d        0x3 
+                0x000000000000e10c        0xd /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e119        0x3 
  .rodata._ZZL11drawSceneryiiE13chickenPacked
-                0x000000000000e120       0x18 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e11c       0x18 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL11drawSceneryiiE5drops
-                0x000000000000e138        0xc /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e134        0xc /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL11drawSceneryiiE9potPacked
-                0x000000000000e144       0x14 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e140       0x14 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL12drawGuardianRKN5rogue5EnemyEiiE12spritePacked
-                0x000000000000e158       0xbd /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e215        0x3 
+                0x000000000000e154       0xbd /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e211        0x3 
  .rodata._ZZL12drawObstacleRKN5rogue4RectEiibbE12pillarPacked
-                0x000000000000e218       0x23 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e23b        0x1 
+                0x000000000000e214       0x23 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e237        0x1 
  .rodata._ZZL12drawObstacleRKN5rogue4RectEiibbE13boulderPacked
-                0x000000000000e23c       0x25 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e261        0x3 
+                0x000000000000e238       0x25 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e25d        0x3 
  .rodata._ZZL12drawRimeHaloiiE4ring
-                0x000000000000e264       0x18 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e260       0x18 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL13drawKeepFloorRKN5rogue4RectES2_iiE6sconce
-                0x000000000000e27c       0x14 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e278       0x14 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL13drawKeepGuardRKN5rogue5EnemyERKNS_12RoomTemplateEiiE16wispSpritePacked
-                0x000000000000e290       0x83 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e313        0x1 
+                0x000000000000e28c       0x83 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e30f        0x1 
  .rodata._ZZL13drawKeepGuardRKN5rogue5EnemyERKNS_12RoomTemplateEiiE17adeptSpritePacked
-                0x000000000000e314       0x7d /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e391        0x3 
+                0x000000000000e310       0x7d /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e38d        0x3 
  .rodata._ZZL13drawKeepGuardRKN5rogue5EnemyERKNS_12RoomTemplateEiiE18archerSpritePacked
-                0x000000000000e394       0x82 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e416        0x2 
+                0x000000000000e390       0x82 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e412        0x2 
  .rodata._ZZL13drawKeepGuardRKN5rogue5EnemyERKNS_12RoomTemplateEiiE18squireSpritePacked
-                0x000000000000e418       0x70 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e414       0x70 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL13drawKeepGuardRKN5rogue5EnemyERKNS_12RoomTemplateEiiE20sentinelSpritePacked
-                0x000000000000e488       0x85 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e50d        0x3 
+                0x000000000000e484       0x85 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e509        0x3 
  .rodata._ZZL13drawKeepGuardRKN5rogue5EnemyERKNS_12RoomTemplateEiiE23squireSwingSpritePacked
-                0x000000000000e510       0x6b /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e57b        0x1 
+                0x000000000000e50c       0x6b /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e577        0x1 
  .rodata._ZZL13drawKeepGuardRKN5rogue5EnemyERKNS_12RoomTemplateEiiE5cross
-                0x000000000000e57c        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e586        0x2 
+                0x000000000000e578        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e582        0x2 
  .rodata._ZZL14drawBriarPatchRKN5rogue10BriarPatchERKNS_12RoomTemplateEiiE5tufts
-                0x000000000000e588       0x12 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e59a        0x2 
+                0x000000000000e584       0x12 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e596        0x2 
  .rodata._ZZL14drawBriarPatchRKN5rogue10BriarPatchERKNS_12RoomTemplateEiiE6sprout
-                0x000000000000e59c        0xf /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e5ab        0x1 
+                0x000000000000e598        0xf /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e5a7        0x1 
  .rodata._ZZL14drawSporePulseiiE8clusters
-                0x000000000000e5ac       0x14 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e5a8       0x14 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL15drawCacheMarkerhiRKN5rogue4RectEE6marker
-                0x000000000000e5c0       0x14 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e5bc       0x14 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE14JetShardPacked
-                0x000000000000e5d4       0x19 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e5ed        0x3 
+                0x000000000000e5d0       0x19 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e5e9        0x3 
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE14RimeHaloPacked
-                0x000000000000e5f0       0x27 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e617        0x1 
+                0x000000000000e5ec       0x27 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e613        0x1 
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE14SeedHuskPacked
-                0x000000000000e618       0x22 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e63a        0x2 
+                0x000000000000e614       0x22 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e636        0x2 
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE15SporeBeadPacked
-                0x000000000000e63c       0x21 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e65d        0x3 
+                0x000000000000e638       0x21 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e659        0x3 
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE16EmberGlassPacked
-                0x000000000000e660       0x23 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e683        0x1 
+                0x000000000000e65c       0x23 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e67f        0x1 
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE16FaultstonePacked
-                0x000000000000e684       0x25 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e6a9        0x3 
+                0x000000000000e680       0x25 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e6a5        0x3 
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE17StaticPearlPacked
-                0x000000000000e6ac       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e6a8       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE7colours
-                0x000000000000e6cc        0xd /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e6d9        0x3 
+                0x000000000000e6c8        0xd /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e6d5        0x3 
  .rodata._ZZL15drawPassiveIconN5rogue7PassiveEiiE7sprites
-                0x000000000000e6dc       0x1c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e6d8       0x1c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL15drawRewardChestvE5parts
-                0x000000000000e6f8       0x46 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e73e        0x2 
+                0x000000000000e6f4       0x46 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e73a        0x2 
  .rodata._ZZL16drawCisternEnemyRKN5rogue5EnemyEiiE11geodePacked
-                0x000000000000e740       0xa4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e73c       0xa4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL16drawCisternEnemyRKN5rogue5EnemyEiiE11larvaPacked
-                0x000000000000e7e4       0x21 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e805        0x3 
+                0x000000000000e7e0       0x21 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e801        0x3 
  .rodata._ZZL16drawCisternEnemyRKN5rogue5EnemyEiiE13crawlerPacked
-                0x000000000000e808       0x27 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e82f        0x1 
+                0x000000000000e804       0x27 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e82b        0x1 
  .rodata._ZZL16drawCisternEnemyRKN5rogue5EnemyEiiE13spitterPacked
-                0x000000000000e830       0x26 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e856        0x2 
+                0x000000000000e82c       0x26 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e852        0x2 
  .rodata._ZZL16drawCisternEnemyRKN5rogue5EnemyEiiE14barnaclePacked
-                0x000000000000e858       0x6f /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e8c7        0x1 
+                0x000000000000e854       0x6f /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e8c3        0x1 
  .rodata._ZZL16drawCisternEnemyRKN5rogue5EnemyEiiE9rayPacked
-                0x000000000000e8c8       0x5a /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e922        0x2 
+                0x000000000000e8c4       0x5a /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e91e        0x2 
  .rodata._ZZL16drawCisternFloorRKN5rogue4RectES2_iiNS_6LayoutEE3cap
-                0x000000000000e924        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e92e        0x2 
+                0x000000000000e920        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e92a        0x2 
  .rodata._ZZL17drawPickerCrystaliihE12facetsPacked
-                0x000000000000e930       0x60 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e92c       0x60 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL17drawPickerCrystaliihE6shades
-                0x000000000000e990       0x23 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000e9b3        0x1 
+                0x000000000000e98c       0x23 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000e9af        0x1 
  .rodata._ZZL5beginhhE6defpal
-                0x000000000000e9b4       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e9b0       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL7drawBatRKN5rogue5EnemyEiiE12spritePacked
-                0x000000000000e9d4       0x38 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000e9d0       0x38 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL8drawCavevE4burn
-                0x000000000000ea0c        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ea16        0x2 
+                0x000000000000ea08        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ea12        0x2 
  .rodata._ZZL8drawCavevE5snare
-                0x000000000000ea18        0xf /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ea27        0x1 
+                0x000000000000ea14        0xf /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ea23        0x1 
  .rodata._ZZL8drawCavevE6frozen
-                0x000000000000ea28        0xf /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ea37        0x1 
+                0x000000000000ea24        0xf /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ea33        0x1 
  .rodata._ZZL8drawCavevE9displaced
-                0x000000000000ea38        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ea42        0x2 
+                0x000000000000ea34        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ea3e        0x2 
  .rodata._ZZL8drawCavevE9fractured
-                0x000000000000ea44        0xf /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ea53        0x1 
+                0x000000000000ea40        0xf /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ea4f        0x1 
  .rodata._ZZL8drawCavevE9rimeChill
-                0x000000000000ea54        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ea5e        0x2 
+                0x000000000000ea50        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ea5a        0x2 
  .rodata._ZZL8drawMageiibE12spritePacked
-                0x000000000000ea60       0x32 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ea92        0x2 
- .rodata._ZZL8drawSeedvE3Hex
-                0x000000000000ea94       0x11 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eaa5        0x3 
+                0x000000000000ea5c       0x32 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ea8e        0x2 
  .rodata._ZZL9drawSlimeRKN5rogue5EnemyEiiE10blobPacked
-                0x000000000000eaa8       0x24 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000ea90       0x24 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL9drawSlimeRKN5rogue5EnemyEiiE11slimePacked
-                0x000000000000eacc       0x3f /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eb0b        0x1 
+                0x000000000000eab4       0x3f /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eaf3        0x1 
  .rodata._ZZL9panelInitvE2gn
-                0x000000000000eb0c       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000eaf4       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZL9panelInitvE2gp
-                0x000000000000eb1c       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000eb04       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZN5rogue12updateWardenERA11_NS_5EnemyERKNS_12RoomTemplateERKNS_8ExplorerEE6spokes
-                0x000000000000eb2c       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000eb14       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZN5rogue17populateEncounterERA11_NS_5EnemyERKNS_7DungeonERKNS_8ExplorerEbE5waves
-                0x000000000000eb4c        0xc /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000eb34        0xc /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata._ZZN5rogue18splitDefeatedSlimeERA11_NS_5EnemyERKNS_12RoomTemplateEE7offsets
-                0x000000000000eb58       0x12 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eb6a        0x2 
+                0x000000000000eb40       0x12 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eb52        0x2 
  .rodata._ZZN5rogue5Enemy8tickWispERKNS_12RoomTemplateERKNS_8ExplorerEmE7offsets
-                0x000000000000eb6c       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000eb54       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata.audio.CastCue
-                0x000000000000eb7c        0x3 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eb7f        0x1 
+                0x000000000000eb64        0x3 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eb67        0x1 
  .rodata.audio.ClackCue
-                0x000000000000eb80        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eb86        0x2 
+                0x000000000000eb68        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eb6e        0x2 
  .rodata.audio.ClearCue
-                0x000000000000eb88        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eb8e        0x2 
+                0x000000000000eb70        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eb76        0x2 
  .rodata.audio.CrystalCue
-                0x000000000000eb90        0x9 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eb99        0x3 
+                0x000000000000eb78        0x9 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eb81        0x3 
  .rodata.audio.GrottoTaps
-                0x000000000000eb9c      0x111 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ecad        0x3 
+                0x000000000000eb84      0x111 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ec95        0x3 
  .rodata.audio.HurtCue
-                0x000000000000ecb0        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ecb6        0x2 
+                0x000000000000ec98        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ec9e        0x2 
  .rodata.audio.ImpactCue
-                0x000000000000ecb8        0x3 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ecbb        0x1 
+                0x000000000000eca0        0x3 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eca3        0x1 
  .rodata.audio.MenuCue
-                0x000000000000ecbc        0x3 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ecbf        0x1 
+                0x000000000000eca4        0x3 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eca7        0x1 
  .rodata.audio.ReactionCue
-                0x000000000000ecc0        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ecc6        0x2 
+                0x000000000000eca8        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ecae        0x2 
  .rodata.audio.TitleSilence
-                0x000000000000ecc8        0x3 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eccb        0x1 
+                0x000000000000ecb0        0x3 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ecb3        0x1 
  .rodata.audio.VictoryCue
-                0x000000000000eccc        0xc /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000ecb4        0xc /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata.audio.WarningCue
-                0x000000000000ecd8        0x9 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000ece1        0x3 
+                0x000000000000ecc0        0x9 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000ecc9        0x3 
  .rodata.loop.part.9.str1.4
-                0x000000000000ece4      0x1ff /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eee3        0x1 
+                0x000000000000eccc      0x1ff /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eecb        0x1 
  .rodata.main.str1.4
-                0x000000000000eee4       0x16 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000eefa        0x2 
+                0x000000000000eecc       0x16 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000eee2        0x2 
  .rodata.str1.4
-                0x000000000000eefc      0x114 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000eee4      0x114 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .rodata.uint32_to_hex_string.str1.4
-                0x000000000000f010       0x14 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000eff8       0x14 /tmp/ccpfOiAy.ltrans0.ltrans.o
                                          0x11 (size before relaxing)
  .rodata.wch_usbcdc_CfgDescr
-                0x000000000000f024       0x4b /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000000000f06f        0x1 
+                0x000000000000f00c       0x4b /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x000000000000f057        0x1 
  .rodata.wch_usbcdc_DevDescr
-                0x000000000000f070       0x12 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000000000f058       0x12 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *(.gnu.linkonce.t.*)
-                0x000000000000f084                . = ALIGN (0x4)
- *fill*         0x000000000000f082        0x2 
+                0x000000000000f06c                . = ALIGN (0x4)
+ *fill*         0x000000000000f06a        0x2 
 
-.rela.dyn       0x000000000000f084        0x0
- .rela.init     0x000000000000f084        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
+.rela.dyn       0x000000000000f06c        0x0
+ .rela.init     0x000000000000f06c        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
  .rela.text.handle_reset
-                0x000000000000f084        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
+                0x000000000000f06c        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
  .rela.text.__libc_init_array
-                0x000000000000f084        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
+                0x000000000000f06c        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
  .rela.text.loop.part.9
-                0x000000000000f084        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
+                0x000000000000f06c        0x0 /home/mike/code/chgame/roguecrystals/build/rev0/release/core/core.a(startup_ch32yyxx.S.o)
 
-.fini           0x000000000000f084        0x0
+.fini           0x000000000000f06c        0x0
  *(SORT_NONE(.fini))
-                0x000000000000f084                . = ALIGN (0x4)
-                0x000000000000f084                PROVIDE (_etext = .)
+                0x000000000000f06c                . = ALIGN (0x4)
+                0x000000000000f06c                PROVIDE (_etext = .)
 
-.preinit_array  0x000000000000f084        0x0
-                0x000000000000f084                PROVIDE (__preinit_array_start = .)
+.preinit_array  0x000000000000f06c        0x0
+                0x000000000000f06c                PROVIDE (__preinit_array_start = .)
  *(.preinit_array)
-                0x000000000000f084                PROVIDE (__preinit_array_end = .)
+                0x000000000000f06c                PROVIDE (__preinit_array_end = .)
 
-.init_array     0x000000000000f084        0x0
-                0x000000000000f084                PROVIDE (__init_array_start = .)
+.init_array     0x000000000000f06c        0x0
+                0x000000000000f06c                PROVIDE (__init_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
  *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
-                0x000000000000f084                PROVIDE (__init_array_end = .)
+                0x000000000000f06c                PROVIDE (__init_array_end = .)
 
-.fini_array     0x000000000000f084        0x0
+.fini_array     0x000000000000f06c        0x0
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
  *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
@@ -1535,116 +1533,116 @@ END GROUP
 
 .boot_magic     0x0000000020000000       0x10
  *(.boot_magic)
- .boot_magic    0x0000000020000000       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+ .boot_magic    0x0000000020000000       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
 
-.dalign         0x0000000020000010        0x0 load address 0x000000000000f084
+.dalign         0x0000000020000010        0x0 load address 0x000000000000f06c
                 0x0000000020000010                . = ALIGN (0x4)
                 0x0000000020000010                PROVIDE (_data_vma = .)
 
-.dlalign        0x000000000000f084        0x0
-                0x000000000000f084                . = ALIGN (0x4)
-                0x000000000000f084                PROVIDE (_data_lma = .)
+.dlalign        0x000000000000f06c        0x0
+                0x000000000000f06c                . = ALIGN (0x4)
+                0x000000000000f06c                PROVIDE (_data_lma = .)
 
-.data           0x0000000020000010      0x430 load address 0x000000000000f084
+.data           0x0000000020000010      0x430 load address 0x000000000000f06c
  *(.gnu.linkonce.r.*)
  .gnu.linkonce.r.chg.glyph
-                0x0000000020000010       0x8e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000010       0x8e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.clearall
-                0x000000002000009e       0x36 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000009e       0x36 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.hline
-                0x00000000200000d4       0xca /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200000d4       0xca /tmp/ccpfOiAy.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.convspan
-                0x000000002000019e       0x8a /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000019e       0x8a /tmp/ccpfOiAy.ltrans0.ltrans.o
  .gnu.linkonce.r.chgfx.convjob
-                0x0000000020000228       0x6e /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000228       0x6e /tmp/ccpfOiAy.ltrans0.ltrans.o
  .gnu.linkonce.r.chg.text35
-                0x0000000020000296       0x68 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000296       0x68 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *(.data .data.*)
  *fill*         0x00000000200002fe        0x2 
- .data.chgame   0x0000000020000300       0x28 /tmp/ccmO4qhA.ltrans0.ltrans.o
+ .data.chgame   0x0000000020000300       0x28 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .data.wch_usbcdc_InterfDescr
-                0x0000000020000328       0x1c /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000328       0x1c /tmp/ccpfOiAy.ltrans0.ltrans.o
  .data.wch_usbcdc_ManufDescr
-                0x0000000020000344        0xe /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000344        0xe /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000352        0x2 
  .data.wch_usbcdc_ProdDescr
-                0x0000000020000354        0xe /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000354        0xe /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000362        0x2 
  .data.wch_usbcdc_SerDescr
-                0x0000000020000364       0x36 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000364       0x36 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *(.gnu.linkonce.d.*)
                 0x00000000200003a0                . = ALIGN (0x8)
  *fill*         0x000000002000039a        0x6 
                 0x0000000020000ba0                PROVIDE (__global_pointer$ = (. + 0x800))
  *(.sdata .sdata.*)
  .sdata.CDC_lineCoding
-                0x00000000200003a0        0x8 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003a0        0x8 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata.CFGHR_tmpB
-                0x00000000200003a8        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003a8        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata.CFGHR_tmpC
-                0x00000000200003ac        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003ac        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata._ZL7s_dirty
-                0x00000000200003b0        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003b0        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata._ZN3palL5dirtyE
-                0x00000000200003b1        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003b1        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata._ZN5audioL7fxPitchE
-                0x00000000200003b2        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003b2        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata._ZN5rogueL7pendingE
-                0x00000000200003b4        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003b4        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *(.sdata2.*)
  *fill*         0x00000000200003b5        0x3 
  .sdata2._ZL12SpellColours
-                0x00000000200003b8        0x7 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003b8        0x7 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200003bf        0x1 
  .sdata2._ZL14PassiveColours
-                0x00000000200003c0        0x7 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003c0        0x7 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200003c7        0x1 
  .sdata2._ZN5rogueL10KeepRosterE
-                0x00000000200003c8        0x5 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003c8        0x5 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200003cd        0x3 
  .sdata2._ZN5rogueL13BranchLayoutsE
-                0x00000000200003d0        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003d0        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata2._ZN5rogueL13CisternRosterE
-                0x00000000200003d4        0x5 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003d4        0x5 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200003d9        0x3 
  .sdata2._ZN5rogueL5StepXE
-                0x00000000200003dc        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003dc        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata2._ZN5rogueL5StepYE
-                0x00000000200003e0        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003e0        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata2._ZZL11drawSceneryiiE7colours
-                0x00000000200003e4        0x7 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003e4        0x7 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200003eb        0x1 
  .sdata2._ZZL12drawObstacleRKN5rogue4RectEiibbE6shades
-                0x00000000200003ec        0x5 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003ec        0x5 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200003f1        0x3 
  .sdata2._ZZL7drawBatRKN5rogue5EnemyEiiE7colours
-                0x00000000200003f4        0x7 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003f4        0x7 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200003fb        0x1 
  .sdata2._ZZL8drawMageiibE7colours
-                0x00000000200003fc        0x7 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200003fc        0x7 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000403        0x1 
  .sdata2._ZZL9drawSlimeRKN5rogue5EnemyEiiE7colours
-                0x0000000020000404        0x7 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000404        0x7 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x000000002000040b        0x1 
  .sdata2._ZZN5rogue17populateEncounterERA11_NS_5EnemyERKNS_7DungeonERKNS_8ExplorerEbE5kinds
-                0x000000002000040c        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000040c        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sdata2._ZZN5rogue5Enemy9tickSlingERKNS_12RoomTemplateERKNS_8ExplorerEiimE5brood
-                0x0000000020000410        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000410        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000416        0x2 
  .sdata2._ZZN5rogue5Enemy9tickSlingERKNS_12RoomTemplateERKNS_8ExplorerEiimE6archer
-                0x0000000020000418        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000418        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x000000002000041e        0x2 
  .sdata2._ZZN5rogue5Enemy9tickSlingERKNS_12RoomTemplateERKNS_8ExplorerEiimE6common
-                0x0000000020000420        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000420        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000426        0x2 
  .sdata2._ZZN5rogue5Enemy9tickSlingERKNS_12RoomTemplateERKNS_8ExplorerEiimE7spitter
-                0x0000000020000428        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000428        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x000000002000042e        0x2 
  .sdata2._ZZN5rogue5Enemy9tickSlingERKNS_12RoomTemplateERKNS_8ExplorerEiimE8huskSpec
-                0x0000000020000430        0x6 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000430        0x6 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000436        0x2 
  .sdata2.wch_usbcdc_LangDescr
-                0x0000000020000438        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000438        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *(.gnu.linkonce.s.*)
                 0x0000000020000440                . = ALIGN (0x8)
  *fill*         0x000000002000043c        0x4 
@@ -1656,163 +1654,165 @@ END GROUP
                 0x0000000020000440                . = ALIGN (0x4)
                 0x0000000020000440                PROVIDE (_edata = .)
 
-.bss            0x0000000020000440     0x2e4c load address 0x000000000000f4b4
+.bss            0x0000000020000440     0x2e4c load address 0x000000000000f49c
                 0x0000000020000440                . = ALIGN (0x4)
                 0x0000000020000440                PROVIDE (_sbss = .)
  *(.sbss*)
  .sbss.CDC_bootRequest
-                0x0000000020000440        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000440        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.CDC_controlLineState
-                0x0000000020000441        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000441        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.CDC_readByteCount
-                0x0000000020000442        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000442        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.CDC_readPointer
-                0x0000000020000443        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000443        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.CDC_writeBusyFlag
-                0x0000000020000444        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000444        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.USB_Addr
-                0x0000000020000445        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000445        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.USB_Config
-                0x0000000020000446        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000446        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.USB_ENUM_OK
-                0x0000000020000447        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000447        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.USB_SetupLen
-                0x0000000020000448        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000448        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.USB_SetupReq
-                0x000000002000044a        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000044a        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.USB_SetupTyp
-                0x000000002000044b        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000044b        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss.USB_pDescr
-                0x000000002000044c        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000044c        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL10rewardHold
-                0x0000000020000450        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000450        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000451        0x3 
  .sbss._ZL10s_readyLen
-                0x0000000020000454        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000454        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL11combatFrame
-                0x0000000020000458        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000458        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL11rewardReady
-                0x000000002000045c        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000045c        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x000000002000045d        0x3 
  .sbss._ZL11titleFrames
-                0x0000000020000460        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000460        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL12invulnerable
-                0x0000000020000464        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000464        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL12pickerReturn
-                0x0000000020000465        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000465        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL12pickupFrames
-                0x0000000020000466        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000466        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL12pickupNotice
-                0x0000000020000467        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000467        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL12rewardChoice
-                0x0000000020000468        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000468        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000469        0x3 
  .sbss._ZL12rewardOffers
-                0x000000002000046c        0x3 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000046c        0x3 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x000000002000046f        0x1 
  .sbss._ZL12savedRunSeed
-                0x0000000020000470        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000470        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL12savedStarter
-                0x0000000020000474        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000474        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL14cacheWaveDelay
-                0x0000000020000475        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000475        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x0000000020000476        0x2 
  .sbss._ZL14claimedRewards
-                0x0000000020000478        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000478        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL14descentStarted
-                0x000000002000047c        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000047c        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL17clearedEncounters
-                0x0000000020000480        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000480        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL17secondaryEquipped
-                0x0000000020000484        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000484        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL18waitForCastRelease
-                0x0000000020000485        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000485        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL23waitForSecondaryRelease
-                0x0000000020000486        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000486        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL6hearts
-                0x0000000020000487        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000487        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL6s_mode
-                0x0000000020000488        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000488        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL6screen
-                0x0000000020000489        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000489        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL7hasSeed
-                0x000000002000048a        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000048a        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL7s_ready
-                0x000000002000048b        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000048b        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL8s_dmaCfg
-                0x000000002000048c        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000048c        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL8selected
-                0x0000000020000490        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000490        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL9cacheWave
-                0x0000000020000491        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000491        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL9oldestOnA
-                0x0000000020000492        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000492        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .sbss._ZL9roomGrace
+                0x0000000020000493        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZL9s_sending
-                0x0000000020000493        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000494        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL3fxIE
-                0x0000000020000494        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000495        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL3fxNE
-                0x0000000020000495        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000496        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ *fill*         0x0000000020000497        0x1 
  .sbss._ZN5audioL3fxTE
-                0x0000000020000496        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000498        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL4softE
-                0x0000000020000498        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000049a        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL5glideE
-                0x0000000020000499        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
- *fill*         0x000000002000049a        0x2 
+                0x000000002000049b        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL5tableE
-                0x000000002000049c        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000049c        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL6fxPrioE
-                0x00000000200004a0        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004a0        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200004a1        0x1 
  .sbss._ZN5audioL6lastHzE
-                0x00000000200004a2        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004a2        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL7fxStepsE
-                0x00000000200004a4        0x4 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004a4        0x4 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL7runningE
-                0x00000000200004a8        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004a8        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5audioL7startedE
-                0x00000000200004a9        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004a9        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200004aa        0x2 
  .sbss._ZN5rogue10spellPowerE
-                0x00000000200004ac        0x2 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004ac        0x2 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .sbss._ZN5rogueL11impactDelayE
-                0x00000000200004ae        0x1 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004ae        0x1 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200004af        0x1 
- .sbss.msTick   0x00000000200004b0        0x8 /tmp/ccmO4qhA.ltrans0.ltrans.o
+ .sbss.msTick   0x00000000200004b0        0x8 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *(.gnu.linkonce.sb.*)
  *(.bss*)
  .bss._ZL11roomEnemies
-                0x00000000200004b8      0x1e4 /tmp/ccmO4qhA.ltrans0.ltrans.o
- .bss._ZL4cast  0x000000002000069c       0xa0 /tmp/ccmO4qhA.ltrans0.ltrans.o
- .bss._ZL4mage  0x000000002000073c       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200004b8      0x1e4 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .bss._ZL4cast  0x000000002000069c       0xa0 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .bss._ZL4mage  0x000000002000073c       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss._ZL5s_job
-                0x000000002000074c       0x10 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000074c       0x10 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss._ZL5s_lut
-                0x000000002000075c      0x400 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000075c      0x400 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss._ZL7dungeon
-                0x0000000020000b5c      0x140 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000b5c      0x140 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss._ZL7s_chunk
-                0x0000000020000c9c      0x400 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020000c9c      0x400 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss._ZL7scenery
-                0x000000002000109c       0x52 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000109c       0x52 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200010ee        0x2 
  .bss._ZL8passives
-                0x00000000200010f0       0x24 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200010f0       0x24 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss._ZL9secondary
-                0x0000000020001114       0xa0 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020001114       0xa0 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss._ZN3palL6stagedE
-                0x00000000200011b4       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
- .bss.gfx_fb    0x00000000200011d4     0x2000 /tmp/ccmO4qhA.ltrans0.ltrans.o
- .bss.gfx_pal   0x00000000200031d4       0x20 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200011b4       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .bss.gfx_fb    0x00000000200011d4     0x2000 /tmp/ccpfOiAy.ltrans0.ltrans.o
+ .bss.gfx_pal   0x00000000200031d4       0x20 /tmp/ccpfOiAy.ltrans0.ltrans.o
  .bss.wch_usbcdc_EP0_buffer
-                0x00000000200031f4        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x00000000200031f4        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x00000000200031fe        0x2 
  .bss.wch_usbcdc_EP1_buffer
-                0x0000000020003200        0xa /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x0000000020003200        0xa /tmp/ccpfOiAy.ltrans0.ltrans.o
  *fill*         0x000000002000320a        0x2 
  .bss.wch_usbcdc_EP2_buffer
-                0x000000002000320c       0x80 /tmp/ccmO4qhA.ltrans0.ltrans.o
+                0x000000002000320c       0x80 /tmp/ccpfOiAy.ltrans0.ltrans.o
  *(.gnu.linkonce.b.*)
  *(COMMON*)
                 0x000000002000328c                . = ALIGN (0x4)
@@ -1831,7 +1831,7 @@ END GROUP
 OUTPUT(/home/mike/code/chgame/roguecrystals/build/rev0/release/roguecrystals.ino.elf elf32-littleriscv)
 
 .comment        0x0000000000000000       0x33
- .comment       0x0000000000000000       0x33 /tmp/ccmO4qhA.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x33 /tmp/ccpfOiAy.ltrans0.ltrans.o
                                          0x34 (size before relaxing)
 
 .debug_frame    0x0000000000000000       0x5c

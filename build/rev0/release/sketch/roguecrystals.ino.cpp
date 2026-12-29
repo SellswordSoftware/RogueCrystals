@@ -92,7 +92,7 @@ static DropKind pickupNotice;
 static uint8_t pickupFrames;
 static Enemy roomEnemies[RoomEnemyCount];
 static uint32_t clearedEncounters;
-static uint8_t hearts, invulnerable;
+static uint8_t hearts, invulnerable, roomGrace;
 static uint32_t combatFrame;
 static Starter selected = Starter::Ice;
 static Screen pickerReturn = Screen::Title;
@@ -107,97 +107,95 @@ static bool encounterActive();
 static bool doorsLocked();
 #line 113 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void enterEncounter();
-#line 124 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 125 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void enterFloor(Floor floor, uint32_t runSeed);
-#line 145 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 146 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void startCave(uint32_t seed, Starter starter);
-#line 160 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 161 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static bool nextActiveGoesOnA();
-#line 164 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 165 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void equipActive(Starter spell);
-#line 229 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 230 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void centered(int y, const char *label, Colour colour);
-#line 233 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 234 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawArtwork(const uint8_t *pixels, uint8_t width, uint8_t height, uint8_t left, uint8_t top, uint8_t scale);
-#line 266 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 267 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawTitle();
-#line 276 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 277 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawPickerCrystal(int x, int y, uint8_t starter);
-#line 310 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 311 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawCrystalCard(int x, uint8_t index, bool focused);
-#line 318 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 319 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawPicker();
-#line 328 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 329 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawPassiveIcon(Passive passive, int x, int y);
-#line 495 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 496 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawRewardCard(int x, CrystalId crystal, bool focused);
-#line 511 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 512 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawCrystalReward();
-#line 544 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 545 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawWindupDots(int x, int y, int vx, int vy, int first, int count, uint8_t width, uint8_t height, Colour colour);
-#line 553 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 554 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawKeepGuard(const Enemy &enemy, const RoomTemplate &room, int x, int y);
-#line 763 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 764 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawGoblin(const Enemy &enemy, int x, int y);
-#line 858 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 859 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawBat(const Enemy &enemy, int x, int y);
-#line 894 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 895 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawSlime(const Enemy &enemy, int x, int y);
-#line 936 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 937 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawWarden(const Enemy &enemy, const RoomTemplate &room, int x, int y);
-#line 971 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 972 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawGuardian(const Enemy &enemy, int x, int y);
-#line 1014 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1015 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawCisternEnemy(const Enemy &enemy, int x, int y);
-#line 1147 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1148 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawRimeHalo(int x, int y);
-#line 1160 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1161 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawSporePulse(int viewX, int viewY);
-#line 1178 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1179 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawReactionJump(const ReactionJump &jump, int viewX, int viewY);
-#line 1195 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1196 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawBriarPatch(const BriarPatch &patch, const RoomTemplate &room, int viewX, int viewY);
-#line 1218 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1219 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawPaint(int x, int y, const PaintRect *rects, uint8_t count);
-#line 1225 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1226 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawSpells(const SpellCast &cast, const RoomTemplate &room, int viewX, int viewY);
-#line 1372 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1373 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawMap();
-#line 1395 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
-static void drawSeed();
-#line 1403 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1396 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawSpellSlot(int x, const char *button, const SpellCast &slot, bool equipped);
-#line 1425 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1418 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static bool rewardClaimedHere();
-#line 1429 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1422 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static bool chestRewardPending();
-#line 1435 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1428 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static bool nearRewardChest();
-#line 1439 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1432 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static int cameraOffset(int follow, int maxOffset);
-#line 1445 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1438 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawScenery(int viewX, int viewY);
-#line 1511 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1504 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void collectSceneryDrop();
-#line 1534 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1527 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawObstacle(const Rect &rock, int viewX, int viewY, bool carved, bool mirror);
-#line 1589 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1582 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawRewardChest();
-#line 1618 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1611 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawCacheMarker(uint8_t side, int center, const Rect &r);
-#line 1633 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1626 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawCisternFloor(const Rect &bounds, const Rect &r, int viewX, int viewY, Layout layout);
-#line 1663 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1656 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawKeepFloor(const Rect &bounds, const Rect &r, int viewX, int viewY);
-#line 1700 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1693 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawCave();
-#line 1907 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1903 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawVictory();
-#line 1913 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1909 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 static void drawDescent();
-#line 1939 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1935 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 void setup();
-#line 1952 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
+#line 1948 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 void loop();
 #line 102 "/home/mike/code/chgame/roguecrystals/roguecrystals.ino"
 [[gnu::noinline]] static bool encounterActive() {
@@ -212,6 +210,7 @@ static bool doorsLocked() {
 }
 
 static void enterEncounter() {
+    roomGrace = SpellFrameRate;
     cacheWaveDelay = 0;
     cacheWave = dungeon.rooms[mage.room].layout == Cache ? 1 : 0;
     if (clearedEncounters & (uint32_t(1) << mage.room)) {
@@ -1493,14 +1492,6 @@ static void drawMap() {
     }
 }
 
-static void drawSeed() {
-    static const char Hex[] = "0123456789ABCDEF";
-    char label[] = "00000000";
-    for (uint8_t digit = 0; digit < 8; ++digit)
-        label[digit] = Hex[(dungeon.seed >> (28 - 4 * digit)) & 15];
-    text35(60, 11, label, Slate);
-}
-
 static void drawSpellSlot(int x, const char *button, const SpellCast &slot, bool equipped) {
     text35(x, 11, button, Slate);
     if (!equipped) {
@@ -1955,7 +1946,6 @@ static void drawCave() {
     for (uint8_t i = 0; i < room.layout; ++i)
         while (*roomName++) {}
     text35(4, 3, roomName, White);
-    drawSeed();
     drawSpellSlot(3, "A", cast, true);
     drawSpellSlot(31, "B", secondary, secondaryEquipped);
     for (uint8_t i = 0; i < uint8_t(Passive::Count); ++i)
@@ -1970,8 +1960,12 @@ static void drawCave() {
     }
     for (uint8_t i = 0; i < 3; ++i) {
         const Colour heart = i < hearts ? Ember : Stone;
-        gfx_fillRect(80 + i * 4, 3, 3, 2, heart);
-        gfx_fillRect(81 + i * 4, 5, 1, 1, heart);
+        const int x = 58 + i * 7;
+        gfx_fillRect(x, 10, 2, 1, heart);
+        gfx_fillRect(x + 3, 10, 2, 1, heart);
+        gfx_fillRect(x, 11, 5, 2, heart);
+        gfx_fillRect(x + 1, 13, 3, 1, heart);
+        gfx_fillRect(x + 2, 14, 1, 1, heart);
     }
     for (uint8_t i = 0; i < cast.tempo; ++i)
         gfx_fillRect(80 + i * 4, 16, 2, 2, Turquoise);
@@ -2152,11 +2146,17 @@ void loop() {
                     --invulnerable;
                 ++combatFrame;
                 bool hitMage = false;
-                for (Enemy &enemy : roomEnemies) {
-                    hitMage |= enemy.tick(shape, mage, combatFrame);
-                    hitMage |= enemy.touchesMage(mage);
+                const bool enemiesReady = !roomGrace;
+                if (enemiesReady) {
+                    for (Enemy &enemy : roomEnemies) {
+                        hitMage |= enemy.tick(shape, mage, combatFrame);
+                        hitMage |= enemy.touchesMage(mage);
+                    }
+                } else {
+                    --roomGrace;
                 }
-                if (dungeon.floor == Floor::Keep && dungeon.rooms[mage.room].layout == Guardian)
+                if (dungeon.floor == Floor::Keep && dungeon.rooms[mage.room].layout == Guardian
+                    && (enemiesReady || !roomEnemies[0].hp))
                     hitMage |= updateWarden(roomEnemies, shape, mage);
                 if (hitMage && !invulnerable) {
                     queueSfx(Sfx::Hurt);
@@ -2166,7 +2166,8 @@ void loop() {
                 }
                 if (wasActive) {
                     splitDefeatedSlime(roomEnemies, shape);
-                    updateBroodSummons(roomEnemies, shape, mage);
+                    if (enemiesReady)
+                        updateBroodSummons(roomEnemies, shape, mage);
                 }
                 if (wasActive && !encounterActive()) {
                     if (cacheWave == 1) {
