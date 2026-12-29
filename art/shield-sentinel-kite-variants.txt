@@ -1,0 +1,78 @@
+Shield Sentinel sprite options (20 x 20)
+. = transparent
+k = #221122
+d = #332244
+s = #665577
+m = #998899
+p = #8844aa
+v = #cc99ee
+t = #66ddcc
+w = #eeeedd
+g = #eebb66
+o = #665533
+
+A1 - Tower Helm
+........kkkkkk......
+.......kkmmmmmk.....
+......kmmmmmmmmk....
+......kmmmmmmmmk....
+......kmdddddddk....
+......kmdtttttdk....
+......kmdddsdddk....
+.....kkmdddsdddkkkk.
+..kkkgkkmmdsdmmmmmk.
+kkkggoggkkkdmssmmmmk
+kgggopogggkmssmmmmmk
+kgoopvpoogkssssmmmmk
+kgoppwpppgkssssmsssk
+kgopwvvpogksddddsssk
+.koppvppgksssssdsssk
+.kgopvpggksssssdskkk
+..kgpppgkssssssskk..
+...kgpgkskkksmmmkk..
+....kgkkkkk.ksssskk.
+....kkkkkk...kkkkkk.
+
+A2 - Ram Crest
+................k...
+...............kkmk.
+...............kmmk.
+.....k....k...kkmmk.
+.....kk..kmkkkkmmmk.
+....kmkkkmmmmmmmmk..
+..kkmmmmmmmmmdmmmk..
+..kmmkmmddddtdddk...
+.kkkkgkkdtttdddkmkk.
+kkkggoggkkkddddmmmk.
+kgggopogggkdddsmmmm.
+kgoopvpoogksssmmmmmk
+kgoppwpppgkssssmmmmk
+kgopwvvpogkdddddmssk
+.koppvppgkssssdssssk
+.kgopvpggksddddsskkk
+..kgpppgkssssssskkk.
+...kgpgkkkkksmmmkk..
+....kgkkkk.kkssssk..
+....kkkkk...kkkkkk..
+
+A3 - Wide Visor
+....................
+....................
+........kkkkkk......
+.......kkmmmmmk.....
+......kkmwwwwmmkk...
+......kmmmmmmmmmk...
+......kdddddddddk...
+..kkkkkktttttttdkkk.
+.kkkkgkkddddddddkmk.
+kkkggoggkkkmdmmmmmmk
+kgggopogggksmsmmmmmk
+kgoopvpoogkmssmmmmmk
+kgoppwpppgksmsssmssk
+kgopwvvpogksmssssssk
+.koppvppgkssdddddssk
+.kgopvpggkssssssskkk
+..kgpppgkssssssskk..
+...kgpgkskkksmmmsk..
+....kgkkkk.kkssskkk.
+....kkkkk...kkkkk...

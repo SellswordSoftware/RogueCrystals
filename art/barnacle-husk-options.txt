@@ -1,0 +1,65 @@
+Barnacle Husk sprite options (22 x 16)
+. = transparent
+k = #221122
+d = #223344
+s = #335566
+m = #558877
+p = #8844aa
+v = #cc99ee
+t = #66ddcc
+w = #eeeedd
+l = #778899
+
+A - Crown Barnacle
+............k.........
+........kkkkvk........
+........vvvvkvkk......
+.....k.kvvkwwtkv......
+....kmkkvvtkkkppk..k..
+...kmtmmvkkkkkppkkmkk.
+...ktmtmvppkpppvsmkmmk
+...mmmmmvppppppvktttkk
+..kmmmmmspppppvsmkkkmk
+..kmmmmssvvvpvssmmmmmk
+..kmmmmsssssvsssmmmmsk
+.ksssdsssssdssssssmssk
+.ksdddddppdddssssdsssk
+kssddddpddpddddddddddk
+.kddddddddddddddddddk.
+..kkkkkkkkkkkkkkkkkkk.
+
+B - Flooded Shell
+......................
+........kkkkkk........
+.......ksssssskk......
+.....kkssmmmmsskk.....
+....kkstttmmdmssk.....
+....kstmmdddvdddsk....
+...kstmmmvvvkvvdskkkk.
+...ksmmmddktttkddskkk.
+...ksmmmddvkkvvdsssssk
+...ksvssddddvddssssdsk
+..kpvvvssssddsssssdddk
+.ksppvpppddddddddddddk
+ksppppppddmmmdddddddsk
+.kssppppdddddmmdddddkk
+.ksssssddddddddddsskk.
+..kkkkkkkkkkkkkkkkkk..
+
+C - Three-Mouth Colony
+............k.........
+........kkvvvk........
+........kvvkpvkk......
+.....k.kvkwwwkkv..k...
+....kmkkvktttkpvkksk..
+..kmmkmmvkkkkkpvdsmsk.
+..kktttkvppkpppsmkkmsk
+..kmkkkmmppppppsskttkk
+..kmkkkmmpppppvsskkksk
+..kmmmmmdvvvpvdssssmsk
+.kdmmmmpddvddpdssssssk
+.kddddppvpppppppssssdk
+kdddpppvpvvppppmmpppdk
+.kddppppppppppmppmmdkk
+.kdppppppppppppppppkk.
+..kkkkkkkkkkkkkkkkkkk.

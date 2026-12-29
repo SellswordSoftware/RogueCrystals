@@ -1,0 +1,35 @@
+/home/mike/code/chgame/roguecrystals/build/rev0/debug/core/pins_arduino.cpp.o: \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/pins_arduino.cpp \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/pins_arduino.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/variant.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/variants/CH32X035/CHGame_Rev0/variant_CHGame_Rev0.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/ch32/PinNames.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/ch32/PinNamesTypes.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/ch32/PortNames.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/ch32/ch32_def.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Core/core_riscv.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/USER/system_ch32x035.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/USER/ch32x035_conf.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_adc.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_awu.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_dbgmcu.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_dma.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_exti.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_flash.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_gpio.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_i2c.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_iwdg.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_pwr.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_rcc.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_spi.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_tim.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_usart.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_wwdg.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/USER/ch32x035_it.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Debug/debug.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/system/CH32X035/SRC/Peripheral/inc/ch32x035_misc.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/variants/CH32X035/CHGame_Rev0/PinNamesVar.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/pins_arduino_analog.h \
+ /home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.3.0/cores/arduino/pins_arduino_digital.h

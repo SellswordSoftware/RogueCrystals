@@ -1,0 +1,41 @@
+Small crystal sprite options (9 x 11)
+. transparent, k outline, h glint, l light face, m body, d shadow
+
+A - Faceted Point
+....k....
+...khk...
+..khlmk..
+.khlmddk.
+.klmdddk.
+.klmdddk.
+.klmdddk.
+.klmdddk.
+..klmdk..
+...kkk...
+.........
+
+B - Cut Gem
+.........
+..kkkkk..
+.kllhlmk.
+kllhmdddk
+kmmmmmddk
+.kmlmddk.
+..klmdk..
+...kdk...
+....k....
+.........
+.........
+
+C - Shard Cluster
+.....k...
+....klk..
+....khdk.
+..k.klmdk
+.klkklmdk
+khlkklmdk
+klmdklmdk
+klmdmlmdk
+.klmdddk.
+..kkkkk..
+.........
