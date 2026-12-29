@@ -31,7 +31,14 @@ version = hashlib.sha256(rom.read_bytes()).hexdigest()[:12]
 replacements = {
     "<title>CHGame Emulator</title>": "<title>Rogue Crystals</title>",
     "<strong>CHGame Emulator</strong>": "<strong>Rogue Crystals</strong>",
-    "if (rom) loadUrl(rom);": f"loadUrl(rom || 'RogueCrystals.bin?v={version}');",
+    "</head>": (
+        "<script>{"
+        "const url = new URL(location.href);"
+        'if (!url.searchParams.has("rom")) {'
+        f'url.searchParams.set("rom", "RogueCrystals.bin?v={version}");'
+        "history.replaceState(null, '', url);"
+        "}}</script></head>"
+    ),
     '<div id="sdoverlay"': (
         '<p class="keys">Powered by the '
         '<a href="https://github.com/joyrider3774/chgame_emulator">CHGame Emulator</a>'
