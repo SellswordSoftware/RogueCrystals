@@ -1,0 +1,60 @@
+name: Deploy browser game
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - uses: actions/checkout@v7
+        with:
+          repository: joyrider3774/chgame_emulator
+          ref: bb183d7863961b5f53dab3c8d3d3c7a9dc4b1a48
+          path: web-emulator
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: '1.5.1'
+      - uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: '6.0.4'
+          actions-cache-folder: emsdk-cache
+      - name: Install CHGame tools
+        env:
+          BOARD_INDEX: https://github.com/bateske/CHGame/releases/download/v0.4.1/package_chgame_index.json
+        run: |
+          python -m pip install -e ./chgamerepo
+          arduino-cli core update-index --additional-urls "$BOARD_INDEX"
+          arduino-cli core install CHGame:ch32v@0.4.1 --additional-urls "$BOARD_INDEX"
+      - name: Build firmware and browser emulator
+        run: bash tools/build-web.sh web-emulator
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: pages
