@@ -37,13 +37,12 @@ replacements = {
         'if (!url.searchParams.has("rom")) {'
         f'url.searchParams.set("rom", "RogueCrystals.bin?v={version}");'
         "history.replaceState(null, '', url);"
-        "}}</script></head>"
-    ),
-    '<div id="sdoverlay"': (
-        '<p class="keys">Powered by the '
+        "}"
+        "addEventListener('DOMContentLoaded', () => document.body.insertAdjacentHTML("
+        """'beforeend', `<p class="keys">Powered by the """
         '<a href="https://github.com/joyrider3774/chgame_emulator">CHGame Emulator</a>'
-        ' · <a href="./emulator-license.txt">MIT license</a></p>\n'
-        '<div id="sdoverlay"'
+        ' · <a href="./emulator-license.txt">MIT license</a></p>`));'
+        "}</script></head>"
     ),
 }
 for original, replacement in replacements.items():
