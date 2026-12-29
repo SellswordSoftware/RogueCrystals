@@ -1,9 +1,0 @@
-{
-  "additionalFiles": "../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../../../..,../../../..,../..,../..",
-  "compiler.optimization_flags": "",
-  "customBuildProperties": "",
-  "fqbn": "CHGame:ch32v:rev0:opt=oslto,rtlib=nano,periph=game,usb=uploadonly",
-  "hardwareFolders": "/home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.4.1,/home/mike/.arduino15/packages/CHGame/hardware/ch32v/0.4.1",
-  "otherLibrariesFolders": "/home/mike/Arduino/libraries",
-  "sketchLocation": "/home/mike/code/chgame/roguecrystals"
-}

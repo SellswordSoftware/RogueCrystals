@@ -1,0 +1,5 @@
+/build/
+/roguecrystals/build/
+/dist/
+/.venv/
+__pycache__/

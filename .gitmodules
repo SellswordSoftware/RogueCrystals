@@ -1,0 +1,3 @@
+[submodule "chgamerepo"]
+	path = chgamerepo
+	url = https://github.com/bateske/CHGame
