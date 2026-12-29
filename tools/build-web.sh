@@ -8,17 +8,34 @@ fi
 emulator=$(cd "$1" && pwd)
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
+# Build a separate copy so the source checkout and native emulator keep their defaults.
+web_source=$(mktemp -d)
+trap 'rm -rf -- "$web_source"' EXIT
+cp -R "$emulator"/{CMakeLists.txt,LICENSE,src,tools,web} "$web_source/"
+
+python3 - "$web_source/src/audio.c" <<'AUDIO'
+from pathlib import Path
+import sys
+
+source = Path(sys.argv[1])
+code = source.read_bytes()
+default_volume = b"a->volume = 0.5f;"
+if code.count(default_volume) != 1:
+    raise SystemExit("Could not find the pinned emulator's default volume")
+source.write_bytes(code.replace(default_volume, b"a->volume = 0.25f;"))
+AUDIO
+
 # This pinned emulator revision models Rev0 hardware.
 ./build.sh rev0
-bash "$emulator/tools/make_web.sh"
+bash "$web_source/tools/make_web.sh"
 
 site=dist/web
 mkdir -p "$site"
-cp "$emulator"/build_web/{CHGame_Emulator.js,CHGame_Emulator.wasm,sdcard.html,sdtools.js} "$site/"
+cp "$web_source"/build_web/{CHGame_Emulator.js,CHGame_Emulator.wasm,sdcard.html,sdtools.js} "$site/"
 cp "$emulator/LICENSE" "$site/emulator-license.txt"
 cp roguecrystals/build/rev0/release/roguecrystals.ino.bin "$site/RogueCrystals.bin"
 
-python3 - "$emulator/build_web/CHGame_Emulator.html" "$site/index.html" <<'PY'
+python3 - "$web_source/build_web/CHGame_Emulator.html" "$site/index.html" <<'PY'
 from pathlib import Path
 import hashlib
 import sys
