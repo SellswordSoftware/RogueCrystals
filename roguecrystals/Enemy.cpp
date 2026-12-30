@@ -241,7 +241,7 @@ bool Enemy::tickStone(const RoomTemplate &room, const Explorer &mage, Enemy *tar
         const int nextY = fractionY + velocityY;
         const int stepX = nextX / 16;
         const int stepY = nextY / 16;
-        const Rect &bounds = room.bounds;
+        const RoomRect &bounds = room.bounds;
         const int targetX = stoneX + stepX;
         const int targetY = stoneY + stepY;
         // Prism bolts cross the throne room columns so they cannot provide permanent cover.
@@ -516,7 +516,7 @@ static bool validSpawn(const Enemy *enemies, uint8_t count, const RoomTemplate &
 
 static bool findSpawn(Random &random, const Enemy *enemies, uint8_t count, const RoomTemplate &room,
                       const Explorer &mage, bool grand, int &x, int &y) {
-    const Rect &r = room.bounds;
+    const RoomRect &r = room.bounds;
     const int safeRadius = grand ? GrandAggroRange + 10 : 27;
     const int spacing = grand ? 26 : 15;
     for (uint8_t attempt = 0; attempt < 80; ++attempt) {
@@ -537,7 +537,7 @@ void populateEncounter(Enemy (&enemies)[RoomEnemyCount], const Dungeon &dungeon,
     for (Enemy &enemy : enemies)
         enemy = {};
     const Room &layout = dungeon.rooms[mage.room];
-    const RoomTemplate &room = Templates[layout.layout];
+    const RoomTemplate &room = dungeon.shape(layout.layout);
     if (layout.layout == Guardian) {
         const EnemyKind kind = dungeon.floor == Floor::Keep ? EnemyKind::Bulwark
             : dungeon.floor == Floor::Cistern ? EnemyKind::Brood : EnemyKind::Guardian;

@@ -20,8 +20,8 @@ void Scenery::enter(const Dungeon &dungeon, uint8_t room) {
     if (random.pick(3) == 0)
         return;
 
-    const RoomTemplate &shape = Templates[layout.layout];
-    const Rect &bounds = shape.bounds;
+    const RoomTemplate &shape = dungeon.shape(layout.layout);
+    const RoomRect &bounds = shape.bounds;
     const uint8_t desired = 2 + random.pick(3);
     for (uint8_t attempt = 0; count < desired && attempt < 64; ++attempt) {
         const int x = bounds.left + 9 + random.pick(bounds.right - bounds.left - 17);

@@ -25,11 +25,14 @@ struct Rect {
     int16_t left, top, right, bottom;
 };
 
+struct RoomRect {
+    uint8_t left, top, right, bottom;
+};
+
 struct RoomTemplate {
-    Rect bounds;
-    Rect rocks[2];
-    uint8_t rockCount;
-    int16_t doorX, doorY;
+    RoomRect bounds;
+    RoomRect rocks[2];
+    uint8_t rockCount, doorX, doorY;
 };
 
 struct Room {
@@ -50,6 +53,8 @@ struct Dungeon {
     uint32_t seed;
     Floor floor;
 
+    const RoomTemplate &shape(Layout layout) const;
+
     uint32_t floorSeed() const;
     void generate(uint32_t runSeed, Floor theme = Floor::Cave);
 };
@@ -65,6 +70,5 @@ struct Explorer {
     void move(const Dungeon &dungeon, int8_t dx, int8_t dy, bool doorsLocked = false);
 };
 
-extern const RoomTemplate Templates[LayoutCount];
 
 }

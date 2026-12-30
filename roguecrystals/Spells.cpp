@@ -16,7 +16,7 @@ const SpellSpec Spells[SpellCount] = {
     {"VENOM", "SLOW POISON ORB", 45, 32, 66},
 };
 
-static bool contains(const Rect &r, int x, int y) {
+static bool contains(const RoomRect &r, int x, int y) {
     return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
 }
 

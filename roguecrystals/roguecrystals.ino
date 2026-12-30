@@ -720,10 +720,12 @@ static void drawKeepGuard(const Enemy &enemy, const RoomTemplate &room, int x, i
             ? enemy.swoop : WispBlinkFrames - enemy.swoop;
         const int atX = targetX - dx * enemy.swoop / WispBlinkFrames;
         const int atY = targetY - dy * enemy.swoop / WispBlinkFrames;
-        gfx_fillRect(atX - span, atY, 2, 2, Lilac);
-        gfx_fillRect(atX + span, atY, 2, 2, Turquoise);
-        gfx_fillRect(atX, atY - span, 2, 2, White);
-        gfx_fillRect(atX, atY + span, 2, 2, Gold);
+        static constexpr Colour shardColours[] = {Lilac, Turquoise, White, Gold};
+        for (int i = 0; i < 4; ++i) {
+            const int offset = i & 1 ? span : -span;
+            gfx_fillRect(atX + (i < 2 ? offset : 0), atY + (i < 2 ? 0 : offset),
+                         2, 2, shardColours[i]);
+        }
         return;
     }
     const bool archer = enemy.kind == EnemyKind::Archer;
@@ -756,8 +758,8 @@ static void drawKeepGuard(const Enemy &enemy, const RoomTemplate &room, int x, i
     if (swinging) {
         const int edge = x + enemy.facing * 15;
         gfx_fillRect(edge, y - 7, 2, 14, Lilac);
-        gfx_fillRect(edge - enemy.facing * 2, y - 10, 2, 3, Lilac);
-        gfx_fillRect(edge - enemy.facing * 2, y + 7, 2, 3, Lilac);
+        static constexpr PaintRect swingTips[] = {{0, -10, 2, 3, Lilac}, {0, 7, 2, 3, Lilac}};
+        drawPaint(edge - enemy.facing * 2, y, swingTips, 2);
     }
 }
 
@@ -940,11 +942,11 @@ static void drawWarden(const Enemy &enemy, const RoomTemplate &room, int x, int 
     if (enemy.windup) {
         if (sweeping || (!enemy.velocityX && !enemy.velocityY)) {
             const int radius = sweeping ? 15 + (30 - enemy.windup) / 3 : 19;
-            for (int offset = -radius; offset <= radius; offset += 4) {
-                gfx_fillRect(x + offset, y - radius, 2, 1, Gold);
-                gfx_fillRect(x + offset, y + radius, 2, 1, Gold);
-                gfx_fillRect(x - radius, y + offset, 1, 2, Gold);
-                gfx_fillRect(x + radius, y + offset, 1, 2, Gold);
+            for (int edge = -radius; edge <= radius; edge += 2 * radius) {
+                for (int offset = -radius; offset <= radius; offset += 4) {
+                    gfx_fillRect(x + offset, y + edge, 2, 1, Gold);
+                    gfx_fillRect(x + edge, y + offset, 1, 2, Gold);
+                }
             }
         } else {
             for (int step = 7; step <= 25; step += 2) {
@@ -1171,8 +1173,8 @@ static void drawSporePulse(int viewX, int viewY) {
     for (const auto &point : clusters) {
         const int x = pulse.x - viewX + radius * point[0] / 5;
         const int y = pulse.y - viewY + radius * point[1] / 5;
-        gfx_fillRect(x, y, 3, 2, Amethyst);
-        gfx_fillRect(x + 1, y - 1, 1, 2, Lilac);
+        static constexpr PaintRect spore[] = {{0, 0, 3, 2, Amethyst}, {1, -1, 1, 2, Lilac}};
+        drawPaint(x, y, spore, 2);
     }
 }
 
@@ -1385,10 +1387,10 @@ static void drawMap() {
                 continue;
             const int cellX = x + 4 * (room.doorCellX(slot) - room.x);
             const int cellY = y + 3 * (room.doorCellY(slot) - room.y);
-            switch (slot % DirectionCount) {
-            case East:  gfx_fillRect(cellX + 3, cellY + 1, 1, 1, Slate); break;
-            case South: gfx_fillRect(cellX + 1, cellY + 2, 1, 1, Slate); break;
-            }
+            const uint8_t direction = slot % DirectionCount;
+            if (direction == East || direction == South)
+                gfx_fillRect(cellX + (direction == East ? 3 : 1),
+                             cellY + (direction == East ? 1 : 2), 1, 1, Slate);
         }
     }
 }
@@ -1524,7 +1526,7 @@ static void collectSceneryDrop() {
     }
 }
 
-static void drawObstacle(const Rect &rock, int viewX, int viewY, bool carved, bool mirror) {
+static void drawObstacle(const RoomRect &rock, int viewX, int viewY, bool carved, bool mirror) {
     // Indexed faces shade from the upper left. Keep the bulk inside the collision rectangle.
     static constexpr uint8_t boulderRuns[] = {
         0x01, 0x10, 0x30, 0x40, 0x30, 0x10, 0x02,
@@ -1603,8 +1605,8 @@ static void drawRewardChest() {
     }
     if (ready) {
         const int lift = (combatFrame / 16) % 2;
-        gfx_fillRect(58, 43 - lift, 5, 2, Lilac);
-        gfx_fillRect(60, 41 - lift, 1, 6, White);
+        static constexpr PaintRect glint[] = {{0, 2, 5, 2, Lilac}, {2, 0, 1, 6, White}};
+        drawPaint(58, 41 - lift, glint, 2);
     }
 }
 
@@ -1623,7 +1625,7 @@ static void drawCacheMarker(uint8_t side, int center, const Rect &r) {
     drawPaint(x, y, marker, 4);
 }
 
-static void drawCisternFloor(const Rect &bounds, const Rect &r, int viewX, int viewY,
+static void drawCisternFloor(const RoomRect &bounds, const Rect &r, int viewX, int viewY,
                              Layout layout) {
     const int width = r.right - r.left + 1;
     for (int y = bounds.top + 8; y < bounds.bottom; y += 10) {
@@ -1644,7 +1646,7 @@ static void drawCisternFloor(const Rect &bounds, const Rect &r, int viewX, int v
         gfx_fillRect(x - viewX, r.bottom + 2, 7, 1, StoneEdge);
     }
     if (layout == Cache || layout == GrandCavern || layout == Guardian) {
-        const int edges[] = {int16_t(r.left + 4), int16_t(r.right - 10)};
+        const int edges[] = {r.left + 4, r.right - 10};
         static constexpr PaintRect cap[] = {{0, 0, 7, 4, Stone}, {1, 1, 5, 2, StoneDark}};
         for (int edge : edges) {
             drawPaint(edge, r.top + 5, cap, 2);
@@ -1653,7 +1655,7 @@ static void drawCisternFloor(const Rect &bounds, const Rect &r, int viewX, int v
     }
 }
 
-static void drawKeepFloor(const Rect &bounds, const Rect &r, int viewX, int viewY) {
+static void drawKeepFloor(const RoomRect &bounds, const Rect &r, int viewX, int viewY) {
     const int width = r.right - r.left + 1;
     const int height = r.bottom - r.top + 1;
     const int aisle = (r.left + r.right) / 2;
@@ -1674,19 +1676,18 @@ static void drawKeepFloor(const Rect &bounds, const Rect &r, int viewX, int view
     }
 
     // Paired wall sconces flank the central aisle.
-    const int sconces[] = {int16_t(r.left + 13), int16_t(r.right - 13)};
+    const int sconces[] = {r.left + 13, r.right - 13};
     static constexpr PaintRect sconce[] = {
         {-2, -3, 5, 9, Ink}, {-1, -1, 3, 4, Ember}, {0, 0, 1, 3, Gold}, {-2, 3, 5, 1, Oak}
     };
     for (int x : sconces)
         drawPaint(x, r.top, sconce, sizeof sconce / sizeof *sconce);
 
+    static constexpr PaintRect leftTrim[] = {{-3, 0, 2, 8, Amethyst}, {-2, 2, 1, 4, Lilac}};
+    static constexpr PaintRect rightTrim[] = {{1, 0, 2, 8, Amethyst}, {1, 2, 1, 4, Lilac}};
     for (int y = bounds.top + 20; y < bounds.bottom - 8; y += 26) {
-        const int row = y - viewY;
-        gfx_fillRect(r.left - 3, row, 2, 8, Amethyst);
-        gfx_fillRect(r.right + 1, row, 2, 8, Amethyst);
-        gfx_fillRect(r.left - 2, row + 2, 1, 4, Lilac);
-        gfx_fillRect(r.right + 1, row + 2, 1, 4, Lilac);
+        drawPaint(r.left, y - viewY, leftTrim, 2);
+        drawPaint(r.right, y - viewY, rightTrim, 2);
     }
 }
 
@@ -1701,8 +1702,8 @@ static void drawCave() {
     const bool cistern = dungeon.floor == Floor::Cistern;
     const bool keep = dungeon.floor == Floor::Keep;
     const Room &room = dungeon.rooms[mage.room];
-    const RoomTemplate &shape = Templates[room.layout];
-    const Rect &bounds = shape.bounds;
+    const RoomTemplate &shape = dungeon.shape(room.layout);
+    const RoomRect &bounds = shape.bounds;
     const int viewX = cameraOffset(mage.x - CenterX, bounds.right + 5 - 127);
     const int viewY = cameraOffset(mage.y - CenterY, bounds.bottom + 5 - 127);
     const Rect r{int16_t(bounds.left - viewX), int16_t(bounds.top - viewY),
@@ -1731,8 +1732,21 @@ static void drawCave() {
             }
         }
     }
-    for (uint8_t i = 0; i < shape.rockCount; ++i)
-        drawObstacle(shape.rocks[i], viewX, viewY, keep || cistern || room.layout == Pillars, i % 2 != 0);
+    for (uint8_t i = 0; i < shape.rockCount; ++i) {
+        const RoomRect &rock = shape.rocks[i];
+        if (rock.left < bounds.left || rock.right > bounds.right) {
+            const int x = rock.left - viewX;
+            const int y = rock.top - viewY;
+            const int w = rock.right - rock.left + 1;
+            const int h = rock.bottom - rock.top + 1;
+            const int insetX = rock.left < bounds.left ? 0 : 3;
+            const int insetY = rock.top < bounds.top ? 0 : 3;
+            gfx_fillRect(x, y, w, h, Stone);
+            gfx_fillRect(x + insetX, y + insetY, w - 3, h - 3, Void);
+        } else {
+            drawObstacle(rock, viewX, viewY, keep || cistern || room.layout == Pillars, i % 2 != 0);
+        }
+    }
 
     for (uint8_t slot = 0; slot < room.doorCount(); ++slot) {
         const int8_t target = room.doors[slot];
@@ -1745,11 +1759,11 @@ static void drawCave() {
         const int doorX = center - viewX;
         const int doorY = center - viewY;
         if (keep && slot % DirectionCount == North) {
-            gfx_fillRect(doorX - 10, r.top - 5, 2, 11, StoneEdge);
-            gfx_fillRect(doorX + 9, r.top - 5, 2, 11, StoneEdge);
-            gfx_fillRect(doorX - 6, r.top - 7, 13, 2, StoneEdge);
-            gfx_fillRect(doorX - 8, r.top - 6, 2, 2, StoneEdge);
-            gfx_fillRect(doorX + 7, r.top - 6, 2, 2, StoneEdge);
+            static constexpr PaintRect arch[] = {
+                {-10, -5, 2, 11, StoneEdge}, {9, -5, 2, 11, StoneEdge},
+                {-6, -7, 13, 2, StoneEdge}, {-8, -6, 2, 2, StoneEdge}, {7, -6, 2, 2, StoneEdge},
+            };
+            drawPaint(doorX, r.top, arch, 5);
         }
         const uint8_t side = slot % DirectionCount;
         const bool horizontal = side == North || side == South;
@@ -1786,8 +1800,11 @@ static void drawCave() {
         if (enemy.huskPuddle) {
             const int puddleX = enemy.stoneX - viewX - HuskPuddleX;
             const int puddleY = enemy.stoneY - viewY - HuskPuddleY;
-            gfx_fillRect(puddleX, puddleY, 2 * HuskPuddleX + 1, 2 * HuskPuddleY + 1, Amethyst);
-            gfx_fillRect(puddleX + 1, puddleY + 1, 2 * HuskPuddleX - 1, 2 * HuskPuddleY - 1, GoblinGreen);
+            static constexpr PaintRect puddle[] = {
+                {0, 0, 2 * HuskPuddleX + 1, 2 * HuskPuddleY + 1, Amethyst},
+                {1, 1, 2 * HuskPuddleX - 1, 2 * HuskPuddleY - 1, GoblinGreen},
+            };
+            drawPaint(puddleX, puddleY, puddle, 2);
             gfx_fillRect(puddleX + 4 + (enemy.huskPuddle % 5), puddleY + 2, 2, 2, White);
         }
         const int x = enemy.x - viewX;
@@ -1864,9 +1881,9 @@ static void drawCave() {
         const int x = 58 + i * 7;
         gfx_fillRect(x, 10, 2, 1, heart);
         gfx_fillRect(x + 3, 10, 2, 1, heart);
-        gfx_fillRect(x, 11, 5, 2, heart);
-        gfx_fillRect(x + 1, 13, 3, 1, heart);
-        gfx_fillRect(x + 2, 14, 1, 1, heart);
+        gfx_fillRect(x, 11, 5, 1, heart);
+        for (int row = 0; row < 3; ++row)
+            gfx_fillRect(x + row, 12 + row, 5 - 2 * row, 1, heart);
     }
     for (uint8_t i = 0; i < cast.tempo; ++i)
         gfx_fillRect(80 + i * 4, 16, 2, 2, Turquoise);
@@ -2030,7 +2047,7 @@ void loop() {
             if (!heldA)
                 waitForCastRelease = false;
             if (!mage.atExit) {
-                const RoomTemplate &shape = Templates[dungeon.rooms[mage.room].layout];
+                const RoomTemplate &shape = dungeon.shape(dungeon.rooms[mage.room].layout);
                 if (previousRoom != mage.room) {
                     enterEncounter();
                     scenery.enter(dungeon, mage.room);
